@@ -26,9 +26,9 @@ Analyze sales data to track performance and generate business insights.
 
 🔹 Dashboard Preview
 
-(Add your screenshot here)
+![Dashboard](dashboard.png)
 
 🔹 Conclusion
 
 This dashboard helps in making data-driven business decisions.
-![Dashboard](dashboard.png)
+
